@@ -90,11 +90,11 @@ Health: 1,000
 
 Armour: 1,000
 
-Move Speed: 10 m/s
+Move Speed: 5 m/s
 
-External Mounts: Special
+External Mounts: Special: 2x Naval Artillery, 1x Cruise Missile Battery, 1x Laser
 
-Internal Mounts: Special
+Internal Mounts: Special: 8x Construction Bay
 
 ## Air Units
 
