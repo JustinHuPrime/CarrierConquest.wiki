@@ -4,72 +4,190 @@ Equipment has two mounting kinds, external or internal, and four sizes - utility
 
 External equipment is either non-combat equipment, in the utility size, or a weapon, in small, medium, and large sizes. Weapons have a rate of fire, a damage per shot, and a range. Rate of fire and range is impaired by vehicle structure damage.
 
-## Autocannon
+General balance guidelines - a small weapons does 4 dps, a medium weapon does 8 dps, and a large weapon does 16 dps. Reduce the DPS by 50% for artillery ranges (8,000 km), increase it by 50% for volley weapons (burst fire)
 
-Size: Small
+## Utility Equipment
+
+### Towing Hook
+
+Allows unit to tow or lift another unit
+
+### Salvage Module
+
+Gathers salvage from the battlefield - return to carrier to use salvage
+
+### Repair Module
+
+Repairs an allied unit
+
+Armour Repair Rate: 0.75/second
+
+Structure Repair Rate: 0.25/second
+
+## Small Weapons
+
+### Autocannon
 
 Rate of Fire: 4/second
 
 Damage: 1/shot
 
-Range: 1000 m
+Range: 1,000 m
 
 Targets: all units
 
-Weapon type: hitscan
+Weapon Type: hitscan
 
-## Anti-tank missile
+### Anti-tank Missile Rack
 
-Size: Small
-
-Rate of Fire: 3 x 0.1/second (3 parallel cooldowns, 5 seconds per shot)
+Rate of Fire: 3 x 0.1/second (3 parallel cooldowns, 10 seconds per shot)
 
 Damage: 20/shot
 
-Range: homing projectile, 1,000 m/s
+Range: 2,000 m
 
-## Medium Cannon
+Targets: surface only
 
-Size: Medium
+Weapon Type: homing projectile, 1,000 m/s
+
+## Medium Weapons
+
+### Cannon
 
 Rate of Fire: 0.75/second (1.5 seconds per shot)
 
 Damage: 10/shot
 
-Range: 2000 m
+Range: 2,000 m
 
 Targets: surface only
 
-Weapon type: hitscan
+Weapon Type: hitscan
 
-## Artillery Cannon
-
-Size: Medium
+### Artillery Cannon
 
 Rate of Fire: 0.5/second (2 seconds per shot)
 
 Damage: 10/shot
 
-Range: 8000 m
+Range: 8,000 m
 
 Targets: surface only, non-line-of-sight
 
-Weapon type: dumb projectile, 1,500 m/s
+Weapon Type: dumb projectile, 1,500 m/s
 
-## Anti-Air Missile Rack
+### Rocket Artillery
 
-Size: Medium
+Rate of Fire: 8 x 0.025/second (8 parallel cooldowns, 40 seconds per shot)
 
-Rate of Fire: 3 x 0.1/second (3 parallel cooldowns, 10 seconds per shot)
+Damage: 30/shot
+
+Range: 8,000 m
+
+Targets: surface only, non-line-of-sight
+
+Weapon Type: dumb projectile, 1,000 m/s
+
+### Anti-Air Missile Rack
+
+Rate of Fire: 3 x 0.05/second (3 parallel cooldowns, 20 seconds per shot)
 
 Damage: 100/shot
 
-Range: 1000 m
+Range: 2,000 m
 
 Targets: air only
 
-Weapon type: homing projectile, 1,000 m/s
+Weapon Type: homing projectile, 1,000 m/s
+
+## Large Weapons
+
+### Naval Artillery
+
+Rate of Fire: 0.25/second (4 seconds per shot)
+
+Damage: 30/shot
+
+Range: 8,000 m
+
+Targets: surface only, non-line-of-sight
+
+Weapon Type: dumb projectile, 1,500 m/s
+
+### Cruise Missile Battery
+
+Rate of Fire: 5 x 0.025/second (5 independent cooldowns, 40 seconds per shot)
+
+Damage: 100/shot
+
+Range: 8,000 m
+
+Targets: surface only, non-line-of-sight
+
+Weapon Type: homing projectile, 1,000 m/s
+
+### Laser
+
+Rate of Fire: 15/second
+
+Damage: 1/shot
+
+Range: 2,000 m
+
+Targets: all units
+
+Weapon Type: hitscan
 
 # Internal Equipment
 
-Internal equipment is either a booster module, or utility equipment. The utility size is not used by internal equipment
+Internal equipment is either a booster module, or utility equipment. The utility size is not used by internal equipment.
+
+## Small Equipment
+
+### Small Internal Armouring
+
+Additional 25 units of armour, stackable
+
+### Small Structure Reinforcement
+
+Additional 50 units of structure, stackable
+
+### Small Range Booster
+
+Additional 15% range, small weapons only, stackable
+
+### Amphibious Conversion
+
+Allows traversal of shallow (less than 5 m deep) water - land units only
+
+## Medium Equipment
+
+### Medium Internal Armouring
+
+Additional 50 units of armour, stackable
+
+### Medium Structure Reinforcement
+
+Additional 100 units of structure, stackable
+
+### Medium Range Booster
+
+Additional 15% range, small and medium weapons, stackable
+
+## Large Equipment
+
+### Large Internal Armouring
+
+Additional 100 units of armour, stackable
+
+### Large Structure Reinforcement
+
+Additional 200 units of structure, stackable
+
+### Large Range Booster
+
+Additional 15% range, small, medium, and large weapons, stackable
+
+### Construction Bay
+
+Allows construction and salvage, one construction queue per bay
