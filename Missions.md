@@ -1,0 +1,1 @@
+The campaign consists of 12 missions.
