@@ -11,25 +11,37 @@ Land units are tank-sized, mounting at largest medium weapons, and are usually o
 ### Utility Vehicle
 
 Health: 100
+
 Armour: 0
+
 Move Speed: 50 km/h
+
 External Mounts: 1x Utility
+
 Internal Mounts: 1x Small
 
 ### Light Tank
 
 Health: 100
+
 Armour: 50
+
 Move Speed: 75 km/h
+
 External Mounts: 1x Small
+
 Internal Mounts: 1x Small
 
 ### Main Battle Tank
 
 Health: 100
+
 Armour: 100
+
 Move Speed: 50 km/h
+
 External Mounts: 1x Medium
+
 Internal Mounts: 2x Small
 
 ## Naval Units
@@ -39,33 +51,49 @@ Naval units are much larger than land units, mounting up to large sized weapons,
 ### Gunboat
 
 Health: 100
+
 Armour: 100
+
 Move Speed: 75 km/h
+
 External Mounts: 1x Medium
+
 Internal Mounts: 1x Medium
 
 ### Frigate
 
 Health: 150
+
 Armour: 150
+
 Move Speed: 50 km/h
+
 External Mounts: 2x Medium
+
 Internal Mounts: 2x Medium
 
 ### Destroyer
 
 Health: 200
+
 Armour: 200
+
 Move Speed: 50 km/h
+
 External Mounts: 2x Large
+
 Internal Mounts: 2x Large
 
 ### The Carrier
 
 Health: 1,000
+
 Armour: 1,000
+
 Move Speed: 50 km/h
+
 External Mounts: Special
+
 Internal Mounts: Special
 
 ## Air Units
@@ -75,17 +103,25 @@ Air units are rotary wing craft, mounting small weapons only and no armour, and 
 ### Transport Helicopter
 
 Health: 50
+
 Armour: 0
+
 Move Speed:
+
 External Mounts: 1x Utility
+
 Internal Mounts: None
 
 ### Attack Helicopter
 
 Health: 100
+
 Armour: 0
+
 Move Speed:
+
 External Mounts: 1x Small
+
 Internal Mounts: 1x Small
 
 # Enemy Units
