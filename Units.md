@@ -56,9 +56,9 @@ Armour: 100
 
 Move Speed: 20 m/s
 
-External Mounts: 1x Medium
+External Mounts: 2x Medium
 
-Internal Mounts: 1x Medium
+Internal Mounts: 2x Medium
 
 ### Frigate
 
@@ -68,9 +68,9 @@ Armour: 150
 
 Move Speed: 15 m/s
 
-External Mounts: 2x Medium
+External Mounts: 3x Medium, 2x Small
 
-Internal Mounts: 2x Medium
+Internal Mounts: 4x Medium
 
 ### Destroyer
 
@@ -80,9 +80,9 @@ Armour: 200
 
 Move Speed: 10 m/s
 
-External Mounts: 2x Large
+External Mounts: 2x Large, 3x Medium, 2x Small
 
-Internal Mounts: 2x Large
+Internal Mounts: 4x Large
 
 ### The Carrier
 
