@@ -8,7 +8,7 @@ General balance guidelines - a small weapons does 4 dps, a medium weapon does 8 
 
 ## Utility Equipment
 
-### Towing Hook
+### Lifting Hook
 
 Allows unit to tow or lift another unit
 
