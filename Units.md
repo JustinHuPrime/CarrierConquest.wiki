@@ -54,7 +54,7 @@ Health: 100
 
 Armour: 100
 
-Move Speed: 20 m/s
+Move Speed: 20 m/s, minimum depth 1 m
 
 External Mounts: 2x Medium
 
@@ -66,7 +66,7 @@ Health: 150
 
 Armour: 150
 
-Move Speed: 15 m/s
+Move Speed: 15 m/s, minimum depth 5 m
 
 External Mounts: 3x Medium, 2x Small
 
@@ -78,7 +78,7 @@ Health: 200
 
 Armour: 200
 
-Move Speed: 10 m/s
+Move Speed: 10 m/s, minimum depth 10 m
 
 External Mounts: 2x Large, 3x Medium, 2x Small
 
@@ -90,7 +90,7 @@ Health: 1,000
 
 Armour: 1,000
 
-Move Speed: 5 m/s
+Move Speed: 5 m/s, minimum depth 20 m
 
 External Mounts: Special: 2x Naval Artillery, 1x Cruise Missile Battery, 1x Laser
 
