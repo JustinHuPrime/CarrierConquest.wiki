@@ -1,0 +1,1 @@
+The eponymous carrier is actually more of an amphibious assault ship. The carrier is intended to use field-expedient manufacturing and maintenance techniques to quickly build, repair, modify, and salvage smaller vessels.
