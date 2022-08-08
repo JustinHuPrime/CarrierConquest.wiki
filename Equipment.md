@@ -156,6 +156,10 @@ Additional 50 units of structure, stackable
 
 Additional 15% range, small weapons only, stackable
 
+### Small Speed Booster
+
+Additional 15% speed, can't be mounted in larger slots, stackable
+
 ### Amphibious Conversion
 
 Allows traversal of shallow (less than 5 m deep) water - land units only
@@ -174,6 +178,10 @@ Additional 100 units of structure, stackable
 
 Additional 15% range, small and medium weapons, stackable
 
+### Medium Speed Booster
+
+Additional 15% speed, can't be mounted in larger slots, stackable
+
 ## Large Equipment
 
 ### Large Internal Armouring
@@ -187,6 +195,10 @@ Additional 200 units of structure, stackable
 ### Large Range Booster
 
 Additional 15% range, small, medium, and large weapons, stackable
+
+### Large Speed Booster
+
+Additional 15% speed, can't be mounted in larger slots, stackable
 
 ### Construction Bay
 
