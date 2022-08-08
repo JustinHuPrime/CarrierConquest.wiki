@@ -1,0 +1,1 @@
+Units have two layers of health - structure and armour. Damage to armour doesn't affect a unit's functioning, and can be repaired quickly. Damage to structure impairs unit functionality proportional to the amount of structure health lost (`debuff = 1 - current_structure / max_structure`).
