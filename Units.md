@@ -14,7 +14,7 @@ Health: 100
 
 Armour: 0
 
-Move Speed: 50 km/h
+Move Speed: 15 m/s
 
 External Mounts: 1x Utility
 
@@ -26,7 +26,7 @@ Health: 100
 
 Armour: 50
 
-Move Speed: 75 km/h
+Move Speed: 20 m/s
 
 External Mounts: 1x Small
 
@@ -38,7 +38,7 @@ Health: 100
 
 Armour: 100
 
-Move Speed: 50 km/h
+Move Speed: 10 m/s
 
 External Mounts: 1x Medium
 
@@ -54,7 +54,7 @@ Health: 100
 
 Armour: 100
 
-Move Speed: 75 km/h
+Move Speed: 20 m/s
 
 External Mounts: 1x Medium
 
@@ -66,7 +66,7 @@ Health: 150
 
 Armour: 150
 
-Move Speed: 50 km/h
+Move Speed: 15 m/s
 
 External Mounts: 2x Medium
 
@@ -78,7 +78,7 @@ Health: 200
 
 Armour: 200
 
-Move Speed: 50 km/h
+Move Speed: 10 m/s
 
 External Mounts: 2x Large
 
@@ -90,7 +90,7 @@ Health: 1,000
 
 Armour: 1,000
 
-Move Speed: 50 km/h
+Move Speed: 10 m/s
 
 External Mounts: Special
 
@@ -106,7 +106,7 @@ Health: 50
 
 Armour: 0
 
-Move Speed:
+Move Speed: 75 m/s
 
 External Mounts: 1x Utility
 
@@ -118,7 +118,7 @@ Health: 100
 
 Armour: 0
 
-Move Speed:
+Move Speed: 100 m/s
 
 External Mounts: 1x Small
 
