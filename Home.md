@@ -1,1 +1,3 @@
 A real-time with pause strategy game with direct and queued orders control of units like Antaeus, and inter-mission persistent units like Homeworld.
+
+The player is in command of a mobile base and any units it produces. A series of missions require the player to complete objectives on a map while enemy units attack the player's units. The player may issue lists of orders to units, tell units to repeat a list of orders, or take direct control of units.
