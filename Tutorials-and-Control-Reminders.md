@@ -2,6 +2,9 @@ The game has an initial tutorial level (skippable), going over the following mec
 
 * Unit selection
 * Giving, queuing, and looping orders to units
+  * Move
+  * Follow
+  * Hold
 * Building units
 * Direct control of units
 
