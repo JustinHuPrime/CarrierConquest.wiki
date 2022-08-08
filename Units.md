@@ -100,7 +100,7 @@ Internal Mounts: Special
 
 Air units are rotary wing craft, mounting small weapons only and no armour, and can fly over any terrain
 
-### Transport Helicopter
+### Utility Helicopter
 
 Health: 50
 
