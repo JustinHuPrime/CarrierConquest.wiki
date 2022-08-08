@@ -1,1 +1,1 @@
-Welcome to the CarrierConquest wiki!
+A real-time with pause strategy game with direct and queued orders control of units like Antaeus, and inter-mission persistent units like Homeworld.
