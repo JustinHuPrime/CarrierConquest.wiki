@@ -40,7 +40,7 @@ Weapon Type: hitscan
 
 ### Anti-tank Missile Rack
 
-Rate of Fire: 3 x 0.1/second (3 parallel cooldowns, 10 seconds per shot)
+Rate of Fire: 3 x 0.1/second (3 shots before reload, 10 second reload)
 
 Damage: 20/shot
 
@@ -78,7 +78,7 @@ Weapon Type: dumb projectile, 1,500 m/s
 
 ### Rocket Artillery
 
-Rate of Fire: 8 x 0.025/second (8 parallel cooldowns, 40 seconds per shot)
+Rate of Fire: 8 x 0.025/second (8 shots before reload, 40 second reload)
 
 Damage: 30/shot
 
@@ -90,7 +90,7 @@ Weapon Type: dumb projectile, 1,000 m/s
 
 ### Anti-Air Missile Rack
 
-Rate of Fire: 3 x 0.05/second (3 parallel cooldowns, 20 seconds per shot)
+Rate of Fire: 3 x 0.05/second (3 shots before reload, 20 second reload)
 
 Damage: 100/shot
 
@@ -116,7 +116,7 @@ Weapon Type: dumb projectile, 1,500 m/s
 
 ### Cruise Missile Battery
 
-Rate of Fire: 5 x 0.025/second (5 independent cooldowns, 40 seconds per shot)
+Rate of Fire: 5 x 0.025/second (5 shots before reload, 40 second reload)
 
 Damage: 100/shot
 
