@@ -14,7 +14,7 @@ Allows unit to tow or lift another unit
 
 ### Salvage Module
 
-Gathers salvage from the battlefield - return to carrier to use salvage
+Gathers salvage from the battlefield - return to carrier or other construction-bay unit to deposit salvage
 
 ### Repair Module
 
