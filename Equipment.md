@@ -2,7 +2,9 @@ Equipment has two mounting kinds, external or internal, and four sizes - utility
 
 # Balance
 
-General balance guidelines - a small weapons does 4 dps, a medium weapon does 8 dps, and a large weapon does 16 dps. Reduce the DPS by 50% for artillery ranges (8,000 km), increase it by 50% for volley weapons (burst fire)
+A small weapons does 4 dps, a medium weapon does 8 dps, and a large weapon does 16 dps. Reduce the DPS by 50% for artillery ranges (8,000 km), increase it by 50% for volley weapons (burst fire).
+
+Small weapons cost 50 metal, medium weapons cost 75 metal, and large weapons cost 100 metal. This is increased by 50% for artillery ranges but decreased by 50% for volley weapons.
 
 # External Equipment
 
@@ -12,13 +14,19 @@ External equipment is either non-combat equipment, in the utility size, or a wea
 
 ### Lifting Hook
 
+Cost: 25 Metal
+
 Allows unit to tow or lift another unit
 
 ### Salvage Module
 
+Cost: 25 Metal
+
 Gathers salvage from the battlefield - return to carrier or other construction-bay unit to deposit salvage
 
 ### Repair Module
+
+Cost: 100 Metal
 
 Repairs an allied unit
 
@@ -29,6 +37,8 @@ Structure Repair Rate: 0.25/second
 ## Small Weapons
 
 ### Autocannon
+
+Cost: 50 Metal
 
 Rate of Fire: 4/second
 
@@ -41,6 +51,8 @@ Targets: all units
 Weapon Type: hitscan
 
 ### Anti-tank Missile Rack
+
+Cost: 25 Metal
 
 Rate of Fire: 3 x 0.1/second (3 shots before reload, 10 second reload)
 
@@ -56,6 +68,8 @@ Weapon Type: homing projectile, 1,000 m/s
 
 ### Cannon
 
+Cost: 75 Metal
+
 Rate of Fire: 0.75/second (1.5 seconds per shot)
 
 Damage: 10/shot
@@ -67,6 +81,8 @@ Targets: surface only
 Weapon Type: hitscan
 
 ### Artillery Cannon
+
+Cost: 100 Metal
 
 Rate of Fire: 0.5/second (2 seconds per shot)
 
@@ -80,6 +96,8 @@ Weapon Type: dumb projectile, 1,500 m/s
 
 ### Rocket Artillery
 
+Cost: 50 Metal
+
 Rate of Fire: 8 x 0.025/second (8 shots before reload, 40 second reload)
 
 Damage: 30/shot
@@ -91,6 +109,8 @@ Targets: surface only, non-line-of-sight
 Weapon Type: dumb projectile, 1,000 m/s
 
 ### Anti-Air Missile Rack
+
+Cost: 50 Metal
 
 Rate of Fire: 3 x 0.05/second (3 shots before reload, 20 second reload)
 
@@ -106,6 +126,8 @@ Weapon Type: homing projectile, 1,000 m/s
 
 ### Naval Artillery
 
+Cost: 150 Metal
+
 Rate of Fire: 0.25/second (4 seconds per shot)
 
 Damage: 30/shot
@@ -118,6 +140,8 @@ Weapon Type: dumb projectile, 1,500 m/s
 
 ### Cruise Missile Battery
 
+Cost: 75 Metal
+
 Rate of Fire: 5 x 0.025/second (5 shots before reload, 40 second reload)
 
 Damage: 100/shot
@@ -129,6 +153,8 @@ Targets: surface only, non-line-of-sight
 Weapon Type: homing projectile, 1,000 m/s
 
 ### Laser
+
+Cost: 100 Metal
 
 Rate of Fire: 15/second
 
