@@ -24,7 +24,7 @@ Allows unit to tow or lift another unit
 
 Cost: 25 Metal
 
-Gathers salvage from the battlefield - return to carrier or other construction-bay unit to deposit salvage
+Gathers salvage from the battlefield - return to carrier or other construction-bay unit to deposit salvage (stores 1000 units of resources)
 
 ### Repair Module
 
