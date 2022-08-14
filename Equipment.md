@@ -164,7 +164,7 @@ Additional 15% speed, can't be mounted in larger slots, stackable
 
 ### Amphibious Conversion
 
-Allows traversal of water - land units only
+Allows traversal of deep water - land units only
 
 ## Medium Equipment
 
