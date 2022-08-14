@@ -1,5 +1,9 @@
 Units have some amount of base structure health, some amount of base armour health, and some base movement speed. Additionally, units have some number of external mounts (of various sizes), mounting weapons or utility equipment, and some number of internal mounts (of various sizes), mounting booster modules and utility equipment exclusively
 
+# Balance
+
+Units cost 1 composite per structure health, and 2 composite per armour health. Additionally, air units have a 2x multiplier applied to their final cost
+
 # Player Units
 
 These are units controlled by the player
@@ -10,7 +14,9 @@ Land units are tank-sized, mounting at largest medium weapons, and are usually o
 
 ### Utility Vehicle
 
-Health: 100
+Cost: 100 Composite
+
+Structure: 100
 
 Armour: 0
 
@@ -22,7 +28,9 @@ Internal Mounts: 1x Small
 
 ### Light Tank
 
-Health: 100
+Cost: 200 Composite
+
+Structure: 100
 
 Armour: 50
 
@@ -34,7 +42,9 @@ Internal Mounts: 1x Small
 
 ### Main Battle Tank
 
-Health: 100
+Cost: 300 Composite
+
+Structure: 100
 
 Armour: 100
 
@@ -50,7 +60,9 @@ Naval units are much larger than land units, mounting up to large sized weapons,
 
 ### Gunboat
 
-Health: 100
+Cost: 300 Composite
+
+Structure: 100
 
 Armour: 100
 
@@ -62,7 +74,9 @@ Internal Mounts: 2x Medium
 
 ### Frigate
 
-Health: 150
+Cost: 450 Composite
+
+Structure: 150
 
 Armour: 150
 
@@ -74,7 +88,9 @@ Internal Mounts: 4x Medium
 
 ### Destroyer
 
-Health: 200
+Cost: 600 Composite
+
+Structure: 200
 
 Armour: 200
 
@@ -86,7 +102,9 @@ Internal Mounts: 4x Large
 
 ### The Carrier
 
-Health: 1,000
+Cost: N/A
+
+Structure: 1,000
 
 Armour: 1,000
 
@@ -102,7 +120,9 @@ Air units are rotary wing craft, mounting small weapons only and no armour, and 
 
 ### Utility Helicopter
 
-Health: 50
+Cost: 100 Composite
+
+Structure: 50
 
 Armour: 0
 
@@ -114,7 +134,9 @@ Internal Mounts: None
 
 ### Attack Helicopter
 
-Health: 100
+Cost: 200 Composite
+
+Structure: 100
 
 Armour: 0
 
