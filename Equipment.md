@@ -1,4 +1,4 @@
-Equipment has two mounting kinds, external or internal, and four sizes - utility, small, medium, and large. Utility equipment can only be mounted in utility sized slots, and only utility equipment may be mounted in utility sized slots. Weapons may be mounted in any slot of its size or larger, but there is no benefit to mounting a smaller weapon in a larger slot.
+Equipment has two mounting kinds, external or internal, and four sizes - utility, small, medium, and large. Utility equipment can only be mounted in utility sized slots, and only utility equipment may be mounted in utility sized slots. Weapons and internal equipment may be mounted in any slot of its size or larger, but there is no benefit to mounting a smaller equipment item in a larger slot.
 
 # Balance
 
@@ -6,7 +6,7 @@ A small weapons does 4 dps, a medium weapon does 8 dps, and a large weapon does 
 
 Small weapons cost 50 metal, medium weapons cost 75 metal, and large weapons cost 100 metal. This is increased by 50% for artillery ranges but decreased by 50% for volley weapons.
 
-Small equipment costs 25 metal, medium equipment costs 50 metal, and large equipment costs 75 metal.
+Small equipment costs 25 metal, medium equipment costs 50 metal, and large equipment costs 100 metal.
 
 # External Equipment
 
@@ -176,39 +176,57 @@ Internal equipment is either a booster module, or utility equipment. The utility
 
 ### Small Internal Armouring
 
+Cost: 25 Metal
+
 Additional 25 units of armour, stackable
 
 ### Small Structure Reinforcement
+
+Cost: 25 Metal
 
 Additional 50 units of structure, stackable
 
 ### Small Range Booster
 
+Cost: 25 Metal
+
 Additional 15% range, small weapons only, stackable
 
 ### Small Speed Booster
+
+Cost: 25 Metal
 
 Additional 15% speed, can't be mounted in larger slots, stackable
 
 ### Amphibious Conversion
 
-Allows traversal of deep water - land units only
+Cost: 25 Metal
+
+Allows traversal of deep water by floating on it - land units only
 
 ## Medium Equipment
 
 ### Medium Internal Armouring
 
+Cost: 50 Metal
+
 Additional 50 units of armour, stackable
 
 ### Medium Structure Reinforcement
+
+Cost: 50 Metal
 
 Additional 100 units of structure, stackable
 
 ### Medium Range Booster
 
+Cost: 50 Metal
+
 Additional 15% range, small and medium weapons, stackable
 
 ### Medium Speed Booster
+
+Cost: 50 Metal
 
 Additional 15% speed, can't be mounted in larger slots, stackable
 
@@ -216,20 +234,30 @@ Additional 15% speed, can't be mounted in larger slots, stackable
 
 ### Large Internal Armouring
 
+Cost: 100 Metal
+
 Additional 100 units of armour, stackable
 
 ### Large Structure Reinforcement
+
+Cost: 100 Metal
 
 Additional 200 units of structure, stackable
 
 ### Large Range Booster
 
+Cost: 100 Metal
+
 Additional 15% range, small, medium, and large weapons, stackable
 
 ### Large Speed Booster
 
+Cost: 100 Metal
+
 Additional 15% speed, can't be mounted in larger slots, stackable
 
 ### Construction Bay
+
+Cost: 200 Metal
 
 Allows construction and salvage, one construction queue per bay
