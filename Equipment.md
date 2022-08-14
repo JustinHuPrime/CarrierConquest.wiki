@@ -1,10 +1,12 @@
 Equipment has two mounting kinds, external or internal, and four sizes - utility, small, medium, and large. Utility equipment can only be mounted in utility sized slots, and only utility equipment may be mounted in utility sized slots. Weapons may be mounted in any slot of its size or larger, but there is no benefit to mounting a smaller weapon in a larger slot.
 
+# Balance
+
+General balance guidelines - a small weapons does 4 dps, a medium weapon does 8 dps, and a large weapon does 16 dps. Reduce the DPS by 50% for artillery ranges (8,000 km), increase it by 50% for volley weapons (burst fire)
+
 # External Equipment
 
 External equipment is either non-combat equipment, in the utility size, or a weapon, in small, medium, and large sizes. Weapons have a rate of fire, a damage per shot, and a range. Rate of fire and range is impaired by vehicle structure damage.
-
-General balance guidelines - a small weapons does 4 dps, a medium weapon does 8 dps, and a large weapon does 16 dps. Reduce the DPS by 50% for artillery ranges (8,000 km), increase it by 50% for volley weapons (burst fire)
 
 ## Utility Equipment
 
