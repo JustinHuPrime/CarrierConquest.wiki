@@ -2,7 +2,7 @@ Units have some amount of base structure health, some amount of base armour heal
 
 # Balance
 
-Units cost 1 composite per structure health, and 2 composite per armour health. Additionally, air units have a 2x multiplier applied to their final cost
+Units cost 1 composite per structure health, and 2 composite per armour health. Additionally, air units have a 2x multiplier applied to their final cost.
 
 # Player Units
 
