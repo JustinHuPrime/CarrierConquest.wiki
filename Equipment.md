@@ -6,6 +6,8 @@ A small weapons does 4 dps, a medium weapon does 8 dps, and a large weapon does 
 
 Small weapons cost 50 metal, medium weapons cost 75 metal, and large weapons cost 100 metal. This is increased by 50% for artillery ranges but decreased by 50% for volley weapons.
 
+Small equipment costs 25 metal, medium equipment costs 50 metal, and large equipment costs 75 metal.
+
 # External Equipment
 
 External equipment is either non-combat equipment, in the utility size, or a weapon, in small, medium, and large sizes. Weapons have a rate of fire, a damage per shot, and a range. Rate of fire and range is impaired by vehicle structure damage.
